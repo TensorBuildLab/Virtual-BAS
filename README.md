@@ -7,8 +7,6 @@ agents can inject at run time.**
 **Author:** [Liang Zhang](mailto:liangzhang1@arizona.edu), University of Arizona, Tucson, AZ, USA
 ([TensorBuild Lab](https://sites.arizona.edu/tensorbuild-lab)); GitHub: [lz356](https://github.com/lz356).
 
-> The journal article describing EmuBAS is under review at *Applied Energy*.
->
 > EmuBAS (emulated BAS) was called *Virtual BAS* until November 2026. The Python package (`virtualbas`), the command
 > line (`vbas`) and this repository's URL keep their names, so existing installs and scripts work unchanged.
 
@@ -164,7 +162,7 @@ difference (see `experiments/exp1_validation.py`).
 ## Citing
 
 If you use EmuBAS, please cite the software (see [CITATION.cff](CITATION.cff)). The accompanying journal article is
-under review at *Applied Energy*; the citation will be added here once it is published.
+in preparation; the citation will be added here once it is published.
 
 ## License
 

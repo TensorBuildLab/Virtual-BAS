@@ -27,8 +27,9 @@ EmuBAS provides that environment:
   EnergyPlus Python API and suspended while the BAS computes.
 * **Outer space** - the real world on top: sensor models (bias, gain, drift, noise, lag, quantisation, spikes, stuck,
   bursty missing data), actuator models (stuck dampers/valves, failures), BAS controllers that only see *observed*
-  values, stochastic occupancy, weather and internal-gain events, and a library of 44 faults/events on five layers
-  (sensor, actuator, equipment, control, network). Every imperfection is defined by an equation and **labelled**.
+  values, stochastic occupancy, weather and internal-gain events, and a library of 52 fault and event types: 38 faults
+  on five layers (sensor, actuator, equipment, control, network) and 14 events. Every imperfection is defined by an
+  equation and **labelled**.
 * **Equipment level** - VAV boxes, AHUs (economizer, coils, fan, filter, static pressure, freeze-stat), chillers
   (incl. refrigerant side), boiler, cooling tower, pumps and DHW are all exposed as BAS points, with Haystack tags and
   Brick classes - 1,207 points for the large office.
